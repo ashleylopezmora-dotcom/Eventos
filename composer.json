@@ -1,0 +1,20 @@
+{
+    "name": "ealop/eventos",
+    "description": "eventos",
+    "type": "project",
+    "require": {
+        "composer/composer": "^2.9"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\Eventos\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ashley Lopez"
+        }
+    ],
+    "minimum-stability": "stable"
+}
